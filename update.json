@@ -1,7 +1,6 @@
 {
-  "version": "1.1.0",
   "versionCode": 2,
-  "url": "https://YOUR-HOST.example/neonhub/NEON_HUB.apk",
-  "sha256": "PUT_THE_APK_SHA256_HERE",
-  "changelog": "Animated game cards, compact update progress, and UI improvements"
+  "versionName": "1.1",
+  "apkUrl": "https://raw.githubusercontent.com/Nazar338/ZF-LOADERS-/main/ZFCHEATSLOADER.apk",
+  "changelog": "Profile and license info, animated game cards, settings shortcuts, and UI improvements."
 }
